@@ -1,1 +1,1 @@
-# Uses only Python standard-library modules; no pip installation required.
+# Python standard library only.
